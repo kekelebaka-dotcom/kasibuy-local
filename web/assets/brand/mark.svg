@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="KasiBuy">
+  <defs>
+    <linearGradient id="kbSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFB063"/>
+      <stop offset="55%"  stop-color="#FF6A1F"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+    <clipPath id="kbClip"><rect width="40" height="40" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#kbClip)">
+    <!-- Sky / sunset -->
+    <rect width="40" height="40" fill="url(#kbSun)"/>
+    <!-- Charcoal township silhouette horizon -->
+    <path d="M 0 27 L 4 27 L 5 25 L 7 25 L 8 27 L 11 23 L 13 26 L 16 22 L 19 25 L 22 23 L 25 25 L 28 22 L 31 25 L 34 24 L 36 26 L 40 26 L 40 40 L 0 40 Z" fill="#141414"/>
+    <!-- K letterform (cream) -->
+    <g fill="#F7EFE0">
+      <rect x="12" y="10" width="4.4" height="20" rx="0.6"/>
+      <polygon points="16.4,19.6 25,10 28.6,10 19.4,20"/>
+      <polygon points="16.4,20.4 25,30 28.6,30 19.4,20"/>
+    </g>
+    <!-- Green commerce dot -->
+    <circle cx="32.5" cy="32.5" r="3.4" fill="#1F9D55"/>
+  </g>
+</svg>

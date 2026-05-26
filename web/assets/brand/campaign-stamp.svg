@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="KasiBuy campaign">
+  <defs>
+    <linearGradient id="kbStampSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFB063"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+    <path id="kbStampArc" d="M 70 70 m -52 0 a 52 52 0 1 1 104 0 a 52 52 0 1 1 -104 0"/>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="70" cy="70" r="68" fill="none" stroke="#141414" stroke-width="2"/>
+  <!-- Inner ring -->
+  <circle cx="70" cy="70" r="58" fill="none" stroke="#141414" stroke-width="1.2"/>
+  <!-- Circular wordmark -->
+  <text font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="10.5" letter-spacing="4" fill="#141414">
+    <textPath href="#kbStampArc" startOffset="0">KASIBUY · CAMPAIGN · LIVE · KASIBUY · CAMPAIGN · LIVE ·</textPath>
+  </text>
+  <!-- Center sunset disc -->
+  <circle cx="70" cy="70" r="32" fill="url(#kbStampSky)"/>
+  <!-- Tiny silhouette horizon inside -->
+  <path d="M 38 80 L 44 80 L 47 76 L 52 76 L 55 79 L 60 74 L 65 78 L 70 73 L 75 78 L 80 75 L 86 79 L 92 76 L 96 80 L 102 80 L 102 92 L 38 92 Z" fill="#141414"/>
+  <!-- KASI text in center -->
+  <text x="70" y="64" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="14" fill="#F7EFE0" letter-spacing="0.5">KASI</text>
+  <!-- Decorative dots -->
+  <circle cx="70" cy="14" r="2" fill="#141414"/>
+  <circle cx="70" cy="126" r="2" fill="#141414"/>
+</svg>

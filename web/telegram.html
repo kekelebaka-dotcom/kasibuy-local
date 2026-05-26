@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<title>Open KasiBuy on Telegram — KasiBuy</title>
+<meta name="description" content="KasiBuy lives inside Telegram. Open the bot, the Mini App, or jump straight into a campaign — from desktop or mobile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/kasibuy.css">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/brand/app-icon.svg">
+<meta property="og:image" content="https://kasibuy.ubuntutown.co.za/assets/brand/og-share.svg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand">
+      <span class="brand-mark" role="img" aria-label="KasiBuy mark"></span>
+      <span>Kasi<span class="brand-buy">Buy</span><small>Township commerce</small></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="/how-it-works">How it works</a>
+      <a href="/sellers">Sell on KasiBuy</a>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/partners">Partners</a>
+      <a href="/telegram" class="active">Telegram</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm hide-mobile"
+         data-kb-telegram data-tg-intent="bot" data-tg-label="header">
+        Open in Telegram
+      </a>
+      <button class="nav-toggle" data-nav-open aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" data-mobile-nav aria-hidden="true" role="dialog">
+  <div class="mobile-nav-scrim" data-nav-close></div>
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-head">
+      <span class="brand"><span class="brand-mark" role="img" aria-label="KasiBuy mark"></span><span>Kasi<span class="brand-buy">Buy</span></span></span>
+      <button class="mobile-nav-close" data-nav-close aria-label="Close">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="/">Home</a>
+      <a href="/how-it-works">How it works</a>
+      <a href="/sellers">Sell on KasiBuy</a>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/partners">Partners</a>
+      <a href="/telegram">Telegram</a>
+      <a href="/trust">Trust &amp; safety</a>
+    </nav>
+    <div class="mobile-nav-foot">
+      <a class="btn btn-primary btn-lg btn-block"
+         data-kb-telegram data-tg-intent="bot" data-tg-label="mobile-drawer">Open in Telegram</a>
+      <a href="/sellers/apply" class="btn btn-ghost-dark btn-block">Become a seller</a>
+      <span class="meta">© <span data-year>2026</span> KasiBuy · Ubuntu Town</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HERO BRIDGE ============ -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Open KasiBuy</span>
+      <h1 class="h-display balance">KasiBuy lives inside Telegram.</h1>
+      <p class="lede balance">No download. No new password. Tap once on your phone — or scan the QR code if you're on desktop — and you're in.</p>
+    </div>
+
+    <div class="tg-bridge">
+      <div class="tg-bridge-copy">
+        <span class="chip chip-sunset"><span class="dot"></span> Live</span>
+        <h2 class="h-2 balance">Start shopping in <span style="color:var(--sunset);">10 seconds</span>.</h2>
+        <p class="lede">@KasiBuyBot opens a Mini App right inside your chat. Browse your township, order, and chat the seller — all in one place.</p>
+
+        <!-- Device-aware primary CTAs -->
+        <div class="tg-bridge-actions">
+          <!-- Mobile primary -->
+          <a class="btn btn-telegram btn-lg" data-only="mobile"
+             data-kb-telegram data-tg-intent="miniapp" data-tg-label="bridge-hero-mobile">
+            Open Mini App
+          </a>
+          <a class="btn btn-ghost btn-lg" data-only="mobile"
+             data-kb-telegram data-tg-intent="bot" data-tg-label="bridge-hero-mobile-bot">
+            Just the bot
+          </a>
+          <!-- Desktop primary -->
+          <a class="btn btn-telegram btn-lg" data-only="desktop"
+             data-kb-telegram data-tg-intent="bot" data-tg-label="bridge-hero-desktop"
+             data-tg-fallback="desktopHelp">
+            Open in Telegram Web
+          </a>
+          <a href="#qr" class="btn btn-ghost btn-lg" data-only="desktop">Scan with my phone</a>
+        </div>
+
+        <div class="trust-strip" style="margin-top:var(--s-3);">
+          <span class="badge-trust"><span class="badge-icon">✓</span> Works on any phone</span>
+          <span class="badge-trust"><span class="badge-icon">✓</span> No app to install for KasiBuy</span>
+          <span class="badge-trust"><span class="badge-icon">✓</span> Free to use</span>
+        </div>
+
+        <div class="tg-bridge-meta">
+          <span>Detected device:</span>
+          <code id="kbDeviceLabel">…</code>
+        </div>
+      </div>
+
+      <!-- QR code (most useful for desktop, also shown on mobile as a fallback) -->
+      <div id="qr" class="stack" style="gap: var(--s-3);">
+        <div class="qr-frame">
+          <div class="qr-host"
+               data-kb-qr
+               data-tg-intent="miniapp"
+               data-tg-payload="home"
+               data-size="220"
+               aria-live="polite"></div>
+        </div>
+        <p class="qr-caption">
+          <strong>Scan to open KasiBuy.</strong><br>
+          Point your camera at the code, then tap the Telegram link.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTENT CARDS — Buyer / Seller / Partner ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Choose your path</span>
+      <h2 class="h-1 balance">Where do you want to start?</h2>
+      <p class="lede">Every link opens the right place in Telegram for you — buyers, sellers, partners, support.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <!-- Buyer -->
+      <article class="intent-card">
+        <div class="card-header">
+          <span class="card-icon">🛒</span>
+          <h3 class="card-title">I'm a buyer</h3>
+        </div>
+        <p class="card-body">Browse verified sellers in your township. Order, pay on delivery, confirm when it arrives.</p>
+        <a class="btn btn-telegram btn-lg btn-block"
+           data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home"
+           data-tg-label="intent-buyer">
+          Open the Mini App
+        </a>
+        <span class="intent-meta">t.me/KasiBuyBot/shop</span>
+      </article>
+
+      <!-- Seller -->
+      <article class="intent-card is-seller">
+        <div class="card-header">
+          <span class="card-icon">🏪</span>
+          <h3 class="card-title">I'm a seller</h3>
+        </div>
+        <p class="card-body">Open your store, list products, get orders straight to your phone. Free to list, same-day payouts.</p>
+        <a class="btn btn-primary btn-lg btn-block"
+           data-kb-telegram data-tg-intent="seller" data-tg-payload="bridge"
+           data-tg-label="intent-seller">
+          Start as a seller
+        </a>
+        <span class="intent-meta">t.me/KasiBuyBot?start=sell_bridge</span>
+      </article>
+
+      <!-- Partner -->
+      <article class="intent-card is-partner">
+        <div class="card-header">
+          <span class="card-icon">🤝</span>
+          <h3 class="card-title">I'm a partner</h3>
+        </div>
+        <p class="card-body">Logistics, payments, NGO or telco partner? Open a conversation with the partnerships team.</p>
+        <a class="btn btn-success btn-lg btn-block"
+           data-kb-telegram data-tg-intent="partner" data-tg-payload="bridge"
+           data-tg-label="intent-partner">
+          Talk to partnerships
+        </a>
+        <span class="intent-meta">t.me/KasiBuyBot?start=partner_bridge</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEEP LINK CATALOGUE ============ -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Telegram entry points</span>
+      <h2 class="h-1 balance">Every door into KasiBuy.</h2>
+      <p class="lede">Drop these links anywhere — WhatsApp status, Instagram bio, flyer QR codes, SMS campaigns.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon">💬</span>
+          <h3 class="card-title">Open the bot</h3>
+        </div>
+        <p class="card-body">The entry chat. New buyers land here, get a welcome message and a button to open the Mini App.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="bot" data-tg-label="catalogue-bot">Open @KasiBuyBot</a>
+          <span class="chip chip-outline">t.me/KasiBuyBot</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon green">📱</span>
+          <h3 class="card-title">Open the Mini App</h3>
+        </div>
+        <p class="card-body">Skip the chat, launch directly into the shopping surface. Best for buyers who already know KasiBuy.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home"
+             data-tg-label="catalogue-miniapp">Open Mini App</a>
+          <span class="chip chip-outline">t.me/KasiBuyBot/shop</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon">🏪</span>
+          <h3 class="card-title">Seller onboarding</h3>
+        </div>
+        <p class="card-body">Triggers the seller intake flow. Pre-filled context so the bot knows the user came from a seller-funnel link.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="seller" data-tg-payload="catalogue"
+             data-tg-label="catalogue-seller">Open seller flow</a>
+          <span class="chip chip-outline">?start=sell_catalogue</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon charcoal">🎉</span>
+          <h3 class="card-title">Campaign deep link</h3>
+        </div>
+        <p class="card-body">Lands the buyer directly inside a specific campaign in the Mini App. Use for ads, flyers and bulk promo.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="campaign" data-tg-payload="mothers-day-soweto"
+             data-tg-label="catalogue-campaign">Open campaign</a>
+          <span class="chip chip-outline">?startapp=campaign_mothers-day-soweto</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon">🆘</span>
+          <h3 class="card-title">Support</h3>
+        </div>
+        <p class="card-body">Direct line to the KasiBuy support team. For disputes, refunds, lost orders and account issues.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="support" data-tg-payload="bridge"
+             data-tg-label="catalogue-support">Talk to support</a>
+          <span class="chip chip-outline">?start=support_bridge</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="card-icon green">🤝</span>
+          <h3 class="card-title">Partner</h3>
+        </div>
+        <p class="card-body">Logistics, payments, NGOs and telcos. Routes to the partnerships inbox with a partner-tagged session.</p>
+        <div class="card-foot">
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="partner" data-tg-payload="catalogue"
+             data-tg-label="catalogue-partner">Open partnerships</a>
+          <span class="chip chip-outline">?start=partner_catalogue</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPLAINER — for users who don't know Telegram ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">First time on Telegram?</span>
+      <h2 class="h-1 balance">It's like WhatsApp — but the apps you need are already inside.</h2>
+      <p class="lede">If you've never used Telegram, here's everything you need to know. It takes about a minute.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>Install Telegram</h3>
+          <p>Get it free from the <a href="https://apps.apple.com/app/telegram-messenger/id686449807">App Store</a> or <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Play Store</a>. It works on any phone made in the last 10 years.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Sign up with your phone number</h3>
+          <p>No email, no password. Telegram sends you a code by SMS — that's the whole signup.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Tap the KasiBuy button</h3>
+          <p>Come back here and tap <strong>Open in Telegram</strong>, or scan the QR code at the top of this page. KasiBuy opens right inside Telegram.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Start shopping</h3>
+          <p>Browse, order, pay on delivery. If anything goes wrong, our support team is one chat away.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-cream">
+  <div class="container container-narrow">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h-1 balance">Common questions about the Telegram bridge.</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>I tapped the button but nothing happened.</summary>
+        <p>You probably don't have Telegram installed yet. Telegram will show you a "Get Telegram" page — install it, then come back and tap the button again. We'll remember where you were going.</p>
+      </details>
+      <details>
+        <summary>I'm on my laptop. Do I have to install Telegram Desktop?</summary>
+        <p>No. The <strong>Open in Telegram Web</strong> button works in any browser — Telegram opens in a new tab. If you'd rather scan a QR code with your phone, use the code at the top of the page.</p>
+      </details>
+      <details>
+        <summary>Is KasiBuy a Telegram bot, an app, or a website?</summary>
+        <p>All three. This website is the trust and information layer. Inside Telegram, @KasiBuyBot is a chat assistant, and the <em>Mini App</em> is the actual shopping surface. They're all KasiBuy.</p>
+      </details>
+      <details>
+        <summary>Does Telegram see my payment details?</summary>
+        <p>No. KasiBuy handles payments and escrow on our own infrastructure. Telegram is only the messaging and Mini App container.</p>
+      </details>
+      <details>
+        <summary>Can I share a campaign link with my customers?</summary>
+        <p>Yes — that's exactly what the campaign deep links are for. Each campaign has a unique <code>t.me/KasiBuyBot/shop?startapp=campaign_&lt;slug&gt;</code> URL you can put on a flyer, in WhatsApp, or as a QR code.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANUAL FALLBACK LINKS ============ -->
+<section class="section">
+  <div class="container container-narrow">
+    <div class="section-head">
+      <span class="eyebrow">Plain links</span>
+      <h2 class="h-2">If a button doesn't work, copy a link.</h2>
+      <p class="mute">These are the same links our buttons use. Long-press to copy, or paste into a browser address bar.</p>
+    </div>
+    <div class="tg-links" id="tgLinkList">
+      <a data-kb-telegram data-tg-intent="bot" data-tg-label="manual-bot"><span>Bot</span><span>t.me/KasiBuyBot</span></a>
+      <a data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home" data-tg-label="manual-miniapp"><span>Mini App</span><span>t.me/KasiBuyBot/shop</span></a>
+      <a data-kb-telegram data-tg-intent="seller" data-tg-payload="manual" data-tg-label="manual-seller"><span>Seller flow</span><span>t.me/KasiBuyBot?start=sell_manual</span></a>
+      <a data-kb-telegram data-tg-intent="campaign" data-tg-payload="mothers-day-soweto" data-tg-label="manual-campaign"><span>Campaign · Mother's Day</span><span>t.me/KasiBuyBot/shop?startapp=campaign_mothers-day-soweto</span></a>
+      <a data-kb-telegram data-tg-intent="support" data-tg-payload="manual" data-tg-label="manual-support"><span>Support</span><span>t.me/KasiBuyBot?start=support_manual</span></a>
+      <a data-kb-telegram data-tg-intent="partner" data-tg-payload="manual" data-tg-label="manual-partner"><span>Partner</span><span>t.me/KasiBuyBot?start=partner_manual</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Desktop fallback panel — surfaces when desktop user clicks Telegram Web link -->
+<div id="desktopHelp" class="tg-fallback-panel" role="status" aria-live="polite">
+  <div class="body">
+    <strong>Opened Telegram Web in a new tab.</strong>
+    <span>If it asks you to sign in, scan the QR code on this page from the Telegram mobile app to log in.</span>
+  </div>
+  <button type="button" class="close" onclick="this.parentElement.classList.remove('open')">Got it</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <span class="brand"><span class="brand-mark" role="img" aria-label="KasiBuy mark"></span><span>Kasi<span class="brand-buy">Buy</span><small>Township commerce</small></span></span>
+        <p>This page is the bridge — every link, button and QR code routes you into KasiBuy on Telegram, on whatever device you're on.</p>
+      </div>
+      <div class="footer-col"><h4>Pages</h4><ul><li><a href="/">Home</a></li><li><a href="/sellers">Sellers</a></li><li><a href="/campaigns">Campaigns</a></li><li><a href="/trust">Trust</a></li></ul></div>
+      <div class="footer-col"><h4>Telegram</h4><ul>
+        <li><a data-kb-telegram data-tg-intent="bot"      data-tg-label="footer-bot">@KasiBuyBot</a></li>
+        <li><a data-kb-telegram data-tg-intent="miniapp"  data-tg-label="footer-miniapp">Mini App</a></li>
+        <li><a data-kb-telegram data-tg-intent="support"  data-tg-label="footer-support">Support</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="/partners">Partners</a></li><li><a href="/contact">Contact</a></li><li><a href="https://ubuntutown.co.za">Ubuntu Town</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> KasiBuy · part of Ubuntu Town</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/kasibuy.js" defer></script>
+<script src="/assets/kasibuy-telegram.js" defer></script>
+<script>
+  // Stamp detected device label once telegram runtime has run
+  window.addEventListener('load', function () {
+    var el = document.getElementById('kbDeviceLabel');
+    if (el) el.textContent = (window.KB && window.KB.telegram && window.KB.telegram.device) || 'unknown';
+  });
+</script>
+</body>
+</html>

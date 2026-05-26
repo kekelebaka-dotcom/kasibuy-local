@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141414">
+<title>KasiBuy — Township social commerce, on Telegram</title>
+<meta name="description" content="KasiBuy connects township sellers and buyers through a Telegram-first social commerce platform. Mobile-first, trust-built, made for the kasi economy.">
+<meta property="og:title" content="KasiBuy — Township social commerce">
+<meta property="og:description" content="Mobile-first commerce for township sellers and buyers — on Telegram, with trust built in.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kasibuy.ubuntutown.co.za">
+<meta property="og:image" content="https://kasibuy.ubuntutown.co.za/assets/brand/og-share.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kasibuy.ubuntutown.co.za/assets/brand/og-share.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/brand/app-icon.svg">
+<link rel="mask-icon" href="/assets/brand/favicon.svg" color="#FF6A1F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/kasibuy.css">
+</head>
+<body data-kb-pageview="homepage_viewed">
+
+<!-- ========== HEADER ========== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="KasiBuy home">
+      <span class="brand-mark" role="img" aria-label="KasiBuy mark"></span>
+      <span>
+        Kasi<span class="brand-buy">Buy</span>
+        <small>Township commerce</small>
+      </span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="/how-it-works">How it works</a>
+      <a href="/sellers">Sell on KasiBuy</a>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/telegram">Telegram</a>
+      <a href="/trust">Trust &amp; safety</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm hide-mobile"
+         data-kb-telegram data-tg-intent="bot" data-tg-label="home-header">
+        <span>Open in Telegram</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <button class="nav-toggle" data-nav-open aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M3 7h18M3 12h18M3 17h18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ========== MOBILE NAV ========== -->
+<div class="mobile-nav" data-mobile-nav aria-hidden="true" role="dialog" aria-label="Menu">
+  <div class="mobile-nav-scrim" data-nav-close></div>
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-head">
+      <span class="brand">
+        <span class="brand-mark" role="img" aria-label="KasiBuy mark"></span>
+        <span>Kasi<span class="brand-buy">Buy</span></span>
+      </span>
+      <button class="mobile-nav-close" data-nav-close aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile primary">
+      <a href="/">Home</a>
+      <a href="/how-it-works">How it works</a>
+      <a href="/sellers">Sell on KasiBuy</a>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/telegram">Telegram</a>
+      <a href="/trust">Trust &amp; safety</a>
+      <a href="/community">Community</a>
+    </nav>
+    <div class="mobile-nav-foot">
+      <a class="btn btn-primary btn-lg btn-block"
+         data-kb-telegram data-tg-intent="bot" data-tg-label="home-drawer">Open in Telegram</a>
+      <a href="/sellers/apply" class="btn btn-ghost-dark btn-block"
+         data-kb-track="seller_cta_clicked" data-kb-label="home-drawer">Become a seller</a>
+      <span class="meta">© <span data-year>2026</span> KasiBuy · Ubuntu Town</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 1. HERO ========== -->
+<section class="hero hero-township">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">
+        <span style="width:8px;height:8px;border-radius:50%;background:var(--commerce);display:inline-block;"></span>
+        Live in Soweto · Tembisa · Khayelitsha
+      </span>
+      <h1 class="h-display balance">
+        Buy from your township.<br>
+        <span style="color:var(--sunset);">Sell to the world.</span>
+      </h1>
+      <p class="lede balance">
+        KasiBuy is the social commerce layer for the kasi economy — discover trusted local sellers, order in seconds, and pay with confidence. All inside Telegram.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg"
+           data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home" data-tg-label="home-hero-buy">
+          <span>Start shopping</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="/sellers/apply" class="btn btn-success btn-lg"
+           data-kb-track="seller_cta_clicked" data-kb-label="home-hero">
+          Become a seller
+        </a>
+      </div>
+      <div class="trust-strip" style="margin-top:var(--s-4);">
+        <span class="badge-trust"><span class="badge-icon">✓</span> Verified sellers</span>
+        <span class="badge-trust"><span class="badge-icon">✓</span> Escrow protected</span>
+        <span class="badge-trust"><span class="badge-icon">✓</span> 24h dispute SLA</span>
+      </div>
+    </div>
+    <div class="proof-stack" aria-hidden="true">
+      <!-- Mini App preview (anchor) -->
+      <div class="proof-phone">
+        <div class="proof-phone-head">
+          <span class="now">14:32</span>
+          <span class="pill">Live</span>
+        </div>
+        <div class="proof-app-bar">
+          <span class="mark">K</span>
+          <span class="name">KasiBuy</span>
+          <span class="loc">📍 Soweto</span>
+        </div>
+        <div class="proof-banner">
+          <span class="eyebrow-mini">Live campaign</span>
+          <strong>Mother's Day · 12 sellers, free delivery</strong>
+        </div>
+        <div class="proof-listings">
+          <div class="proof-listing">
+            <span class="avatar" style="background:var(--sunset-soft);">🛍️</span>
+            <span class="text"><strong>Mama Lebo's Spaza</strong><small>Soweto · 4.9 ★</small></span>
+            <span class="price">R148</span>
+          </div>
+          <div class="proof-listing">
+            <span class="avatar" style="background:#FFE8CF;">🎂</span>
+            <span class="text"><strong>Nandi's Cakes</strong><small>Tembisa · 4.8 ★</small></span>
+            <span class="price">R220</span>
+          </div>
+          <div class="proof-listing">
+            <span class="avatar" style="background:var(--commerce-soft);">👔</span>
+            <span class="text"><strong>Bra Sipho Tailors</strong><small>Alex · 4.9 ★</small></span>
+            <span class="price">R380</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. Verified seller card -->
+      <div class="proof-card is-seller">
+        <span class="pc-icon">🏪</span>
+        <span class="pc-text">
+          <strong>Mama Lebo's Spaza</strong>
+          <small>Soweto · 4.9 ★</small>
+        </span>
+        <span class="kb-verified" style="font-size:22px;" role="img" aria-label="KasiBuy verified"></span>
+      </div>
+
+      <!-- 2. Campaign card -->
+      <div class="proof-card is-campaign">
+        <span class="pc-icon">🎉</span>
+        <span class="pc-text">
+          <strong>Mother's Day</strong>
+          <small>12 sellers · free delivery</small>
+        </span>
+        <span class="pc-pill">Live</span>
+      </div>
+
+      <!-- 3. New order notification (Telegram bot blue) -->
+      <div class="proof-card is-notif">
+        <span class="pc-icon">🤖</span>
+        <span class="pc-text">
+          <strong>New order from Thandi</strong>
+          <small>R148 · escrow held</small>
+        </span>
+        <span class="pc-pill">14:32</span>
+      </div>
+
+      <!-- 4. Parcel / order confirmation -->
+      <div class="proof-card is-parcel">
+        <span class="pc-icon">📦</span>
+        <span class="pc-text">
+          <strong>Order delivered</strong>
+          <small>Soweto · just now</small>
+        </span>
+        <span class="pc-pill">✓</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 2. TRUST BADGE ROW ========== -->
+<section class="section-tight section-surface" style="border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="row-between" style="row-gap:var(--s-3);">
+      <span class="eyebrow">Trusted across the kasi economy</span>
+      <div class="trust-strip">
+        <span class="badge-trust"><span class="badge-icon">✓</span> ID-verified sellers</span>
+        <span class="badge-trust"><span class="badge-icon">✓</span> Township coordinators</span>
+        <span class="badge-trust"><span class="badge-icon">✓</span> Payment escrow</span>
+        <span class="badge-trust"><span class="badge-icon">✓</span> Human support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3. STATS BLOCK ========== -->
+<section class="section section-charcoal">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">The kasi economy, in numbers</span>
+      <h2 class="h-1 balance">Built on the streets, not in a boardroom.</h2>
+    </div>
+    <div class="stat-grid">
+      <div class="stat stat-charcoal">
+        <span class="stat-value" data-count-to="312" data-suffix="+">0</span>
+        <span class="stat-label">Verified sellers onboarded</span>
+      </div>
+      <div class="stat stat-charcoal">
+        <span class="stat-value" data-count-to="14">0</span>
+        <span class="stat-label">Townships activated</span>
+      </div>
+      <div class="stat stat-charcoal">
+        <span class="stat-value" data-count-to="98.4" data-suffix="%" data-decimals="1">0</span>
+        <span class="stat-label">Orders delivered on time</span>
+      </div>
+      <div class="stat stat-charcoal">
+        <span class="stat-value" data-count-to="24" data-suffix="h">0</span>
+        <span class="stat-label">Dispute resolution SLA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 4. HOW KASIBUY WORKS — Discover · Chat · Buy · Grow ========== -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How KasiBuy works</span>
+      <h2 class="h-1 balance">Four steps from your phone to your front door.</h2>
+      <p class="lede">A flow that respects how the kasi economy actually moves — quick, human, trusted.</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card card-hover">
+        <span class="card-icon">🔍</span>
+        <span class="chip chip-charcoal" style="align-self:flex-start;">01 · Discover</span>
+        <h3 class="card-title">Find your township</h3>
+        <p class="card-body">Browse verified sellers near you. Fresh stock, today's offers, seller ratings — all in one feed.</p>
+      </article>
+      <article class="card card-hover">
+        <span class="card-icon" style="background:#D6EEFA;color:#1A88BD;">💬</span>
+        <span class="chip chip-charcoal" style="align-self:flex-start;">02 · Chat</span>
+        <h3 class="card-title">Talk to the seller</h3>
+        <p class="card-body">One-tap chat. Ask about sizes, timing, delivery — directly inside Telegram. No new app, no new login.</p>
+      </article>
+      <article class="card card-hover">
+        <span class="card-icon green">🛒</span>
+        <span class="chip chip-charcoal" style="align-self:flex-start;">03 · Buy</span>
+        <h3 class="card-title">Order &amp; pay safely</h3>
+        <p class="card-body">Pay on delivery or via secure escrow. Money is held until you confirm the order arrived in good shape.</p>
+      </article>
+      <article class="card card-hover">
+        <span class="card-icon" style="background:var(--sunset-soft);color:var(--sunset-deep);">📈</span>
+        <span class="chip chip-charcoal" style="align-self:flex-start;">04 · Grow</span>
+        <h3 class="card-title">Build trust, level up</h3>
+        <p class="card-body">Sellers grow ratings, unlock features, get payouts. Buyers earn wallet credits with every order.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5. FOR BUYERS / FOR SELLERS ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Two sides, one platform</span>
+      <h2 class="h-1 balance">For buyers, for sellers — built for both.</h2>
+    </div>
+    <div class="split">
+      <!-- For Buyers -->
+      <article class="split-pane for-buyers">
+        <span class="pane-eyebrow">For buyers</span>
+        <h3>Your township, one tap away.</h3>
+        <ul>
+          <li>Browse verified spazas, salons, kitchens &amp; tailors near you</li>
+          <li>Chat sellers directly — no awkward calls, no forms</li>
+          <li>Pay on delivery or with safe escrow</li>
+          <li>Dispute support in 24 hours, in your language</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-cream btn-lg"
+             data-kb-telegram data-tg-intent="miniapp" data-tg-payload="buyers" data-tg-label="home-buyers">
+            Start shopping
+          </a>
+          <a href="/how-it-works" class="btn btn-ghost-dark btn-lg" style="color:#fff; border-color: rgba(255,255,255,0.4);">How it works</a>
+        </div>
+      </article>
+
+      <!-- For Sellers -->
+      <article class="split-pane for-sellers">
+        <span class="pane-eyebrow" style="color:var(--sunset);">For sellers</span>
+        <h3>Your business, open to your whole township.</h3>
+        <ul>
+          <li>Free to list — no setup fee, no monthly fee</li>
+          <li>Orders straight to your phone via Telegram</li>
+          <li>Same-day payouts after delivery confirmation</li>
+          <li>Township coordinators help with onboarding and disputes</li>
+        </ul>
+        <div class="actions">
+          <a href="/sellers/apply" class="btn btn-primary btn-lg"
+             data-kb-track="seller_cta_clicked" data-kb-label="home-split-pane">
+            Apply to sell
+          </a>
+          <a href="/sellers" class="btn btn-ghost-dark btn-lg">See seller tools</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 6. CAMPAIGN PREVIEW ========== -->
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head row-between" style="align-items:flex-end;">
+      <div>
+        <span class="eyebrow">What's live this week</span>
+        <h2 class="h-1 balance" style="margin-top:var(--s-2);">Campaigns by township.</h2>
+      </div>
+      <a href="/campaigns" class="btn btn-ghost"
+         data-kb-track="campaign_cta_clicked" data-kb-label="home-campaigns-all">All campaigns →</a>
+    </div>
+    <div class="grid grid-3">
+      <article class="card card-sunset card-hover" style="position:relative; overflow:visible;">
+        <span class="kb-stamp top-right" role="img" aria-label="KasiBuy campaign"></span>
+        <span class="chip chip-charcoal" style="align-self:flex-start;">Live now · Soweto</span>
+        <h3 class="card-title">Mother's Day · 12 sellers, free delivery</h3>
+        <p class="card-body" style="color:rgba(20,20,20,0.78);">Flowers, cakes, sleepwear and gift hampers from twelve hand-picked Soweto sellers. Order by 14:00 for same-day.</p>
+        <div class="card-foot">
+          <a href="/campaigns/mothers-day-soweto" class="btn btn-secondary btn-sm"
+             data-kb-track="campaign_cta_clicked" data-kb-label="home-mothers-day">View →</a>
+          <a class="btn btn-cream btn-sm"
+             data-kb-telegram data-tg-intent="campaign" data-tg-payload="mothers-day-soweto"
+             data-tg-label="home-campaign-mothers-day">Open in Telegram</a>
+        </div>
+      </article>
+      <article class="card card-hover">
+        <span class="chip chip-sunset" style="align-self:flex-start;">Saturday · Tembisa</span>
+        <h3 class="card-title">Spaza Saturday</h3>
+        <p class="card-body">10% off across 40+ spaza shops in Tembisa. Stock up on essentials from sellers you already trust.</p>
+        <div class="card-foot">
+          <a href="/campaigns/spaza-saturday" class="btn btn-ghost btn-sm"
+             data-kb-track="campaign_cta_clicked" data-kb-label="home-spaza-saturday">Learn more →</a>
+          <a class="btn btn-telegram btn-sm"
+             data-kb-telegram data-tg-intent="campaign" data-tg-payload="spaza-saturday"
+             data-tg-label="home-campaign-spaza">Open campaign</a>
+        </div>
+      </article>
+      <article class="card card-charcoal card-hover">
+        <span class="chip chip-sunset" style="align-self:flex-start;">Coming · Heritage Month</span>
+        <h3 class="card-title">Heritage Market</h3>
+        <p class="card-body">A celebration of kasi-made fashion, food and craft. Apply to feature your business this September.</p>
+        <div class="card-foot">
+          <a href="/sellers/apply" class="btn btn-cream btn-sm"
+             data-kb-track="seller_cta_clicked" data-kb-label="home-heritage-feature">Apply to feature →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 7. TRUST & SAFETY PREVIEW ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Trust &amp; safety</span>
+      <h2 class="h-1 balance">Built for the way the kasi economy actually works.</h2>
+      <p class="lede">We verify every seller. We hold every payment until delivery is confirmed. And there's always a human you can talk to.</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card card-cream">
+        <span class="card-icon green">🛡️</span>
+        <h3 class="card-title">Verified ID</h3>
+        <p class="card-body">Every seller passes ID and proof-of-address checks before going live.</p>
+      </article>
+      <article class="card card-cream">
+        <span class="card-icon green">🔒</span>
+        <h3 class="card-title">Escrow on every order</h3>
+        <p class="card-body">Payments are held safely until you confirm delivery. No "EFT and pray".</p>
+      </article>
+      <article class="card card-cream">
+        <span class="card-icon green">⚖️</span>
+        <h3 class="card-title">24h dispute SLA</h3>
+        <p class="card-body">If something goes wrong, our team replies within 24 hours, in your language.</p>
+      </article>
+      <article class="card card-cream">
+        <span class="card-icon green">👥</span>
+        <h3 class="card-title">Township coordinators</h3>
+        <p class="card-body">Local coordinators vouch for sellers and resolve issues face-to-face.</p>
+      </article>
+    </div>
+    <div class="row" style="margin-top: var(--s-6); gap: var(--s-3);">
+      <a href="/trust" class="btn btn-ghost">Read the full Trust &amp; Safety policy →</a>
+      <a class="btn btn-telegram btn-sm"
+         data-kb-telegram data-tg-intent="support" data-tg-payload="home"
+         data-tg-label="home-support"
+         data-kb-track="support_cta_clicked" data-kb-label="home-trust-support">Talk to support</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 8. ECOSYSTEM: Website → Bot → Mini App ========== -->
+<section class="section section-charcoal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">The KasiBuy ecosystem</span>
+      <h2 class="h-1 balance" style="color:var(--cream);">Three surfaces. One platform.</h2>
+      <p class="lede">Each layer has a job — and together they make a social commerce platform that actually fits township life.</p>
+    </div>
+    <div class="flow">
+      <article class="flow-step is-web">
+        <span class="flow-icon">🌍</span>
+        <span class="role">Layer 01</span>
+        <h3>Website</h3>
+        <p class="mute">The trust and information layer. Sellers apply here, partners learn here, campaigns launch here, the public discovers the brand.</p>
+        <span class="flow-tag">kasibuy.ubuntutown.co.za</span>
+      </article>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <article class="flow-step is-bot">
+        <span class="flow-icon">🤖</span>
+        <span class="role">Layer 02</span>
+        <h3>Telegram Bot</h3>
+        <p class="mute">The conversational and notification layer. Orders, updates, support, seller alerts — all flow through @KasiBuyBot.</p>
+        <span class="flow-tag">@KasiBuyBot</span>
+      </article>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <article class="flow-step is-app">
+        <span class="flow-icon">📱</span>
+        <span class="role">Layer 03</span>
+        <h3>Telegram Mini App</h3>
+        <p class="mute">The active commerce layer. Browse, chat, checkout, track — the full shopping surface, with no separate app to install.</p>
+        <span class="flow-tag">t.me/KasiBuyBot/shop</span>
+      </article>
+    </div>
+    <div class="row" style="margin-top: var(--s-8); gap: var(--s-3);">
+      <a class="btn btn-primary btn-lg"
+         data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home" data-tg-label="home-ecosystem">
+        Open the Mini App
+      </a>
+      <a href="/telegram" class="btn btn-ghost-dark btn-lg">See the bridge</a>
+    </div>
+  </div>
+</section>
+
+<!-- Telegram bridge final CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-block cta-sunset">
+      <span class="eyebrow" style="color:var(--charcoal);">Open KasiBuy</span>
+      <h2 class="h-1 balance" style="max-width:760px;">Already on Telegram? You're already on KasiBuy.</h2>
+      <p class="lede" style="max-width:620px;">Tap once. Shop your township in seconds.</p>
+      <div class="actions">
+        <a class="btn btn-telegram btn-lg"
+           data-kb-telegram data-tg-intent="miniapp" data-tg-payload="home" data-tg-label="home-final-cta">Open @KasiBuyBot</a>
+        <a href="/telegram" class="btn btn-secondary btn-lg">See bridge options</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 9. FOOTER ========== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <span class="brand">
+          <span class="brand-mark" role="img" aria-label="KasiBuy mark"></span>
+          <span>Kasi<span class="brand-buy">Buy</span><small>Township commerce</small></span>
+        </span>
+        <p>A mobile-first social commerce platform connecting township sellers and buyers — through Telegram, with trust built in.</p>
+        <div class="row">
+          <a class="btn btn-primary btn-sm"
+             data-kb-telegram data-tg-intent="bot" data-tg-label="home-footer">Open in Telegram</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="/how-it-works">How it works</a></li>
+          <li><a href="/sellers">Sell on KasiBuy</a></li>
+          <li><a href="/campaigns">Campaigns</a></li>
+          <li><a href="/telegram">Telegram bridge</a></li>
+          <li><a href="/community">Community</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Trust</h4>
+        <ul>
+          <li><a href="/trust">Trust &amp; safety</a></li>
+          <li><a href="/legal/terms">Terms</a></li>
+          <li><a href="/legal/privacy">Privacy</a></li>
+          <li><a href="/legal/seller-agreement">Seller agreement</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="/partners">Partner with us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a class="" data-kb-telegram data-tg-intent="support" data-tg-label="footer-support"
+                 data-kb-track="support_cta_clicked" data-kb-label="home-footer">Support</a></li>
+          <li><a href="https://ubuntutown.co.za">Ubuntu Town</a></li>
+          <li><a href="/components.html">Components</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> KasiBuy · part of Ubuntu Town</span>
+      <span class="legal">
+        <a href="/legal/terms">Terms</a>
+        <a href="/legal/privacy">Privacy</a>
+        <a href="/legal/cookies">Cookies</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/kasibuy.js" defer></script>
+<script src="/assets/kasibuy-telegram.js" defer></script>
+</body>
+</html>

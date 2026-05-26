@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="KasiBuy">
+  <defs>
+    <linearGradient id="kbFav" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFB063"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#kbFav)"/>
+  <!-- charcoal ground bar -->
+  <rect y="22" width="32" height="10" fill="#141414"/>
+  <!-- K -->
+  <g fill="#F7EFE0">
+    <rect x="9" y="8" width="3.6" height="16" rx="0.5"/>
+    <polygon points="12.6,15.6 20,8 23,8 15.3,16"/>
+    <polygon points="12.6,16.4 20,24 23,24 15.3,16"/>
+  </g>
+  <!-- green dot -->
+  <circle cx="26" cy="26" r="2.8" fill="#1F9D55"/>
+</svg>

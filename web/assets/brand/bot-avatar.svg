@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KasiBuy bot avatar">
+  <defs>
+    <linearGradient id="kbBotSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFC78A"/>
+      <stop offset="55%" stop-color="#FF6A1F"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+    <clipPath id="kbBotClip"><circle cx="256" cy="256" r="256"/></clipPath>
+  </defs>
+  <g clip-path="url(#kbBotClip)">
+    <rect width="512" height="512" fill="url(#kbBotSky)"/>
+    <!-- Sun glow -->
+    <circle cx="360" cy="200" r="100" fill="#FFE5B0" opacity="0.55"/>
+    <!-- Charcoal township base (lower 40%) -->
+    <path d="M 0 340 L 40 340 L 50 320 L 80 320 L 90 340
+             L 130 290 L 170 290 L 175 340
+             L 220 280 L 270 280 L 275 340
+             L 320 270 L 380 270 L 385 340
+             L 430 300 L 475 300 L 480 340
+             L 512 340 L 512 512 L 0 512 Z" fill="#141414"/>
+    <!-- K letter -->
+    <g fill="#F7EFE0">
+      <rect x="150" y="170" width="56" height="200" rx="6"/>
+      <polygon points="202,265 320,160 372,160 250,270"/>
+      <polygon points="202,275 320,380 372,380 250,270"/>
+    </g>
+    <!-- Green commerce dot -->
+    <circle cx="402" cy="402" r="32" fill="#1F9D55"/>
+  </g>
+</svg>

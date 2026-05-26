@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KasiBuy app icon">
+  <defs>
+    <linearGradient id="kbAppSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFC78A"/>
+      <stop offset="40%" stop-color="#FFB063"/>
+      <stop offset="80%" stop-color="#FF6A1F"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+    <radialGradient id="kbAppSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#FFE5B0"/>
+      <stop offset="60%" stop-color="#FFB063"/>
+      <stop offset="100%" stop-color="#FF6A1F" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="kbAppClip"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#kbAppClip)">
+    <!-- Sky -->
+    <rect width="512" height="512" fill="url(#kbAppSky)"/>
+    <!-- Sun -->
+    <circle cx="380" cy="190" r="120" fill="url(#kbAppSun)"/>
+    <!-- Township silhouette horizon -->
+    <path d="M 0 360
+             L 30 360 L 35 340 L 50 340 L 55 360
+             L 80 290 L 100 290 L 105 360
+             L 130 320 L 160 320 L 165 360
+             L 195 280 L 230 280 L 230 360
+             L 265 300 L 305 300 L 310 360
+             L 345 270 L 395 270 L 400 360
+             L 430 320 L 470 320 L 475 360
+             L 512 360 L 512 512 L 0 512 Z" fill="#141414"/>
+    <!-- Power line poles + wire -->
+    <g stroke="#141414" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7">
+      <line x1="60"  y1="290" x2="60"  y2="345"/>
+      <line x1="220" y1="270" x2="220" y2="320"/>
+      <line x1="380" y1="260" x2="380" y2="310"/>
+      <path d="M 60 295 Q 220 280 380 270" />
+    </g>
+    <!-- K letterform — big, bold, cream -->
+    <g fill="#F7EFE0" transform="translate(0 12)">
+      <rect x="130" y="170" width="60" height="220" rx="6"/>
+      <polygon points="186,275 320,150 374,150 240,280"/>
+      <polygon points="186,285 320,410 374,410 240,280"/>
+    </g>
+    <!-- Green commerce dot -->
+    <circle cx="412" cy="412" r="36" fill="#1F9D55"/>
+    <!-- Cart hint inside green dot -->
+    <g fill="#FFFFFF" transform="translate(396 396)">
+      <path d="M 5 7 L 7 7 L 9 18 L 26 18 L 28 10 L 12 10 L 11 8" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="13" cy="24" r="2.2"/>
+      <circle cx="24" cy="24" r="2.2"/>
+    </g>
+  </g>
+</svg>
