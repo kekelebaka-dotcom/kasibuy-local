@@ -407,6 +407,72 @@ hr { border: 0; border-top: 1px solid var(--line); margin: var(--s-8) 0; }
   flex-shrink: 0;
 }
 
+/* ============================================================
+   Illustration slots — drop-in for any final asset (SVG/PNG/JPG/WebP)
+   Each slot enforces aspect ratio + rounded mask + lazy load defaults
+   ============================================================ */
+.illust {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-md);
+  object-fit: cover;
+  background: var(--cream-deep); /* shows while image loads */
+}
+
+/* Step panel slots — How it works */
+.illust-step {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-md);
+  margin: calc(var(--s-6) * -1) calc(var(--s-6) * -1) 0;
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  background: var(--cream);
+}
+
+/* Buyer / seller pane visuals */
+.split-pane .illust-pane {
+  aspect-ratio: 3 / 2;
+  border-radius: var(--r-lg);
+  margin-top: auto;
+}
+
+/* Campaign card media — full-bleed at the top */
+.illust-campaign {
+  aspect-ratio: 16 / 9;
+  margin: calc(var(--s-6) * -1) calc(var(--s-6) * -1) 0;
+  border-radius: var(--r-lg) var(--r-lg) 0 0;
+  background: var(--charcoal);
+}
+
+/* Trust section hero illustration */
+.illust-trust {
+  aspect-ratio: 1000 / 360;
+  border-radius: var(--r-xl);
+  margin-bottom: var(--s-8);
+  background: var(--cream);
+  box-shadow: var(--shadow-md);
+}
+
+/* Ecosystem diagram — wide banner above the flow */
+.illust-ecosystem {
+  aspect-ratio: 1200 / 420;
+  border-radius: var(--r-xl);
+  margin-bottom: var(--s-8);
+  background: var(--charcoal-soft);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Mobile: scale ecosystem to portrait so the diagram still reads */
+@media (max-width: 760px) {
+  .illust-ecosystem { aspect-ratio: 4 / 5; object-position: center; }
+}
+
+/* When a card has an illust at the top, restack padding sensibly */
+.card > .illust-step,
+.card > .illust-campaign {
+  margin-top: calc(var(--s-6) * -1);
+}
+
 /* Campaign stamp — drop onto any card corner */
 .kb-stamp {
   position: absolute;
@@ -924,17 +990,80 @@ body.nav-open { overflow: hidden; }
 .proof-card.is-parcel .pc-icon { background: var(--commerce); color: #fff; }
 .proof-card.is-parcel .pc-pill { background: var(--commerce); color: #fff; }
 
-/* Subtle float animation — disabled for reduced motion */
+/* =====================================================
+   Hero motion polish — calm, premium, CSS only
+   Respects prefers-reduced-motion below.
+   ===================================================== */
+
+/* 1. Floating proof cards (existing) */
 @keyframes pc-float {
   0%, 100% { transform: translateY(0); }
   50%      { transform: translateY(-4px); }
 }
-.proof-card { animation: pc-float 6s ease-in-out infinite; }
-.proof-card.is-campaign { animation-delay: -1.5s; }
-.proof-card.is-notif    { animation-delay: -3s; }
-.proof-card.is-parcel   { animation-delay: -4.5s; }
+.proof-card { animation: pc-float 6s ease-in-out infinite; will-change: transform; }
+.proof-card.is-seller   { animation-duration: 6.2s; animation-delay: -0.6s; }
+.proof-card.is-campaign { animation-duration: 7.4s; animation-delay: -1.8s; }
+.proof-card.is-notif    { animation-duration: 5.8s; animation-delay: -3.1s; }
+.proof-card.is-parcel   { animation-duration: 6.8s; animation-delay: -4.4s; }
+
+/* 2. Cart notification dot — soft sunset pulse */
+@keyframes kb-badge-pulse {
+  0%   { box-shadow: 0 0 0 0   rgba(255, 106, 31, 0.55); }
+  70%  { box-shadow: 0 0 0 8px rgba(255, 106, 31, 0);    }
+  100% { box-shadow: 0 0 0 0   rgba(255, 106, 31, 0);    }
+}
+.pp-tab .badge {
+  animation: kb-badge-pulse 2.4s ease-out infinite;
+}
+
+/* 3. Live campaign banner — gentle diagonal shimmer */
+@keyframes kb-banner-shimmer {
+  0%   { transform: translateX(-130%) skewX(-12deg); opacity: 0; }
+  15%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateX(260%) skewX(-12deg);  opacity: 0; }
+}
+.proof-banner::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0;
+  left: 0;
+  width: 38%;
+  background: linear-gradient(
+    100deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.22) 45%,
+    rgba(255, 255, 255, 0.38) 50%,
+    rgba(255, 255, 255, 0.22) 55%,
+    transparent 100%
+  );
+  transform: translateX(-130%) skewX(-12deg);
+  animation: kb-banner-shimmer 5.5s ease-in-out 1.6s infinite;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* 4. Very subtle breathing glow behind the phone */
+@keyframes kb-phone-breathe {
+  0%, 100% { opacity: 0.78; transform: scale(1); }
+  50%      { opacity: 1;    transform: scale(1.035); }
+}
+.proof-stack::before {
+  animation: kb-phone-breathe 7.5s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+/* 5. Reduced-motion: hold everything still */
 @media (prefers-reduced-motion: reduce) {
-  .proof-card { animation: none; }
+  .proof-card,
+  .pp-tab .badge,
+  .proof-stack::before {
+    animation: none !important;
+  }
+  .proof-banner::after {
+    animation: none !important;
+    display: none;
+  }
 }
 
 /* Mobile: tighten the stack so it doesn't dominate the page */
@@ -1335,28 +1464,76 @@ html[data-device="android"] [data-only="android"] { display: revert; }
   opacity: 0.85;
 }
 
-/* Township commerce hero background — abstract pattern */
+/* Township commerce hero background — cinematic image + cream overlay */
 .hero-township {
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(70% 50% at 100% 0%, rgba(255,106,31,0.18), transparent 60%),
-    radial-gradient(60% 50% at 0% 100%, rgba(31,157,85,0.14), transparent 60%),
-    var(--cream);
+  background: var(--cream);
+  isolation: isolate;
 }
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+}
+/* Dark-to-cream readability overlay sits between image and content */
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    /* vertical fade — cream-heavy at top for headline */
+    linear-gradient(180deg,
+      rgba(247,239,224,0.95) 0%,
+      rgba(247,239,224,0.78) 30%,
+      rgba(247,239,224,0.42) 62%,
+      rgba(247,239,224,0.18) 100%
+    ),
+    /* horizontal fade — cream stronger on the left (under copy) */
+    linear-gradient(90deg,
+      rgba(247,239,224,0.55) 0%,
+      rgba(247,239,224,0.12) 50%,
+      rgba(247,239,224,0) 100%
+    );
+}
+/* Subtle dot pattern, kept light over the image */
 .hero-township::before {
   content: "";
   position: absolute; inset: 0;
+  z-index: 1;
   background-image:
-    radial-gradient(rgba(20,20,20,0.06) 1px, transparent 1.4px);
+    radial-gradient(rgba(20,20,20,0.05) 1px, transparent 1.4px);
   background-size: 22px 22px;
-  background-position: 0 0;
-  mask-image: radial-gradient(120% 80% at 50% 30%, #000, transparent 75%);
-  -webkit-mask-image: radial-gradient(120% 80% at 50% 30%, #000, transparent 75%);
+  mask-image: radial-gradient(120% 80% at 50% 25%, #000, transparent 70%);
+  -webkit-mask-image: radial-gradient(120% 80% at 50% 25%, #000, transparent 70%);
   pointer-events: none;
-  opacity: 0.6;
+  opacity: 0.45;
 }
-.hero-township > * { position: relative; }
+/* Hero foreground content sits above the background image + overlay */
+.hero-township > .container,
+.hero-township > .hero-inner { position: relative; z-index: 2; }
+
+/* Reduce overlay intensity on small screens so the image breathes */
+@media (max-width: 640px) {
+  .hero-bg::after {
+    background:
+      linear-gradient(180deg,
+        rgba(247,239,224,0.96) 0%,
+        rgba(247,239,224,0.85) 35%,
+        rgba(247,239,224,0.55) 70%,
+        rgba(247,239,224,0.25) 100%
+      );
+  }
+}
 
 /* Banner shown when desktop user clicks a Telegram link (paired via data-tg-fallback) */
 .tg-fallback-panel {

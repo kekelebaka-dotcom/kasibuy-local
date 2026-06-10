@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="KasiBuy ecosystem diagram: Website connects to Telegram Bot connects to Telegram Mini App">
+  <defs>
+    <linearGradient id="ediskmark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFB063"/>
+      <stop offset="100%" stop-color="#E2541A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="22" fill="#211E1B"/>
+  <!-- Subtle township horizon at base -->
+  <path d="M 0 360 L 80 360 L 90 340 L 160 340 L 170 360 L 250 360 L 262 332 L 330 332 L 340 360 L 420 360 L 432 340 L 510 340 L 520 360 L 600 360 L 612 328 L 680 328 L 690 360 L 760 360 L 770 340 L 850 340 L 860 360 L 940 360 L 950 330 L 1020 330 L 1030 360 L 1110 360 L 1120 340 L 1200 340 L 1200 420 L 0 420 Z" fill="#141414"/>
+
+  <!-- 1. Website (laptop) -->
+  <g transform="translate(80 90)">
+    <rect width="240" height="160" rx="14" fill="#F7EFE0"/>
+    <rect x="0" y="160" width="240" height="14" rx="4" fill="#141414"/>
+    <rect x="100" y="160" width="40" height="6" rx="2" fill="#3A3A3A"/>
+    <!-- browser chrome -->
+    <rect x="10" y="10" width="220" height="22" fill="#EEDFC2"/>
+    <circle cx="22" cy="21" r="4" fill="#FF6A1F"/>
+    <circle cx="36" cy="21" r="4" fill="#FFCC66"/>
+    <circle cx="50" cy="21" r="4" fill="#1F9D55"/>
+    <rect x="64" y="14" width="160" height="14" rx="3" fill="#F7EFE0"/>
+    <text x="74" y="24" font-family="'Plus Jakarta Sans',sans-serif" font-weight="700" font-size="9" fill="#7A6F5C">kasibuy.ubuntutown.co.za</text>
+    <!-- content rows -->
+    <rect x="20" y="46" width="80" height="60" rx="6" fill="url(#ediskmark)"/>
+    <rect x="110" y="46" width="110" height="14" rx="3" fill="#141414"/>
+    <rect x="110" y="68" width="90" height="8" rx="2" fill="#7A6F5C"/>
+    <rect x="110" y="82" width="100" height="8" rx="2" fill="#7A6F5C"/>
+    <rect x="20" y="120" width="60" height="22" rx="11" fill="#FF6A1F"/>
+    <rect x="90" y="120" width="60" height="22" rx="11" fill="#EEDFC2"/>
+    <text x="206" y="200" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="14" fill="#F7EFE0">Website</text>
+    <text x="206" y="218" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="600" font-size="10" fill="rgba(247,239,224,0.55)" letter-spacing="2">TRUST LAYER</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <g transform="translate(335 170)">
+    <line x1="0" y1="0" x2="80" y2="0" stroke="#FF6A1F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 70 -8 L 84 0 L 70 8 Z" fill="#FF6A1F"/>
+  </g>
+
+  <!-- 2. Telegram Bot (chat bubble) -->
+  <g transform="translate(440 60)">
+    <rect width="280" height="220" rx="22" fill="#229ED9"/>
+    <!-- header -->
+    <rect width="280" height="40" rx="22" fill="#1A88BD"/>
+    <rect y="20" width="280" height="20" fill="#1A88BD"/>
+    <circle cx="28" cy="20" r="14" fill="url(#ediskmark)"/>
+    <text x="50" y="18" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="13" fill="#F7EFE0">@KasiBuyBot</text>
+    <text x="50" y="32" font-family="'Plus Jakarta Sans',sans-serif" font-weight="500" font-size="9" fill="rgba(247,239,224,0.75)">online</text>
+    <!-- messages -->
+    <g>
+      <rect x="20" y="58" width="180" height="28" rx="10" fill="#F7EFE0"/>
+      <rect x="32" y="68" width="120" height="4" rx="1" fill="#7A6F5C"/>
+      <rect x="32" y="76" width="80" height="4" rx="1" fill="#7A6F5C"/>
+    </g>
+    <g>
+      <rect x="80" y="96" width="180" height="28" rx="10" fill="#7BC4E8"/>
+      <rect x="94" y="106" width="100" height="4" rx="1" fill="#141414"/>
+      <rect x="94" y="114" width="140" height="4" rx="1" fill="#141414"/>
+    </g>
+    <g>
+      <rect x="20" y="134" width="180" height="28" rx="10" fill="#F7EFE0"/>
+      <rect x="32" y="144" width="80" height="4" rx="1" fill="#7A6F5C"/>
+      <rect x="32" y="152" width="120" height="4" rx="1" fill="#7A6F5C"/>
+    </g>
+    <!-- Open Mini App button -->
+    <g transform="translate(40 174)">
+      <rect width="200" height="30" rx="15" fill="#FF6A1F"/>
+      <text x="100" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="12" fill="#F7EFE0">Open Mini App ↗</text>
+    </g>
+    <text x="140" y="246" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="14" fill="#F7EFE0">Telegram Bot</text>
+    <text x="140" y="264" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="600" font-size="10" fill="rgba(247,239,224,0.55)" letter-spacing="2">NOTIFICATION LAYER</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <g transform="translate(735 170)">
+    <line x1="0" y1="0" x2="80" y2="0" stroke="#FF6A1F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 70 -8 L 84 0 L 70 8 Z" fill="#FF6A1F"/>
+  </g>
+
+  <!-- 3. Mini App (phone) -->
+  <g transform="translate(860 50)">
+    <rect width="180" height="260" rx="26" fill="#141414"/>
+    <rect x="60" y="10" width="60" height="10" rx="5" fill="#000"/>
+    <rect x="10" y="28" width="160" height="222" rx="18" fill="#211E1B"/>
+    <!-- app header -->
+    <g transform="translate(20 40)">
+      <rect width="22" height="22" rx="6" fill="url(#ediskmark)"/>
+      <text x="30" y="16" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="11" fill="#F7EFE0">KasiBuy</text>
+    </g>
+    <!-- campaign banner -->
+    <rect x="20" y="72" width="140" height="36" rx="6" fill="#FF6A1F"/>
+    <text x="28" y="94" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="9" fill="#141414">Mother's Day · 12 sellers</text>
+    <!-- product cards -->
+    <g>
+      <rect x="20" y="118" width="66" height="60" rx="6" fill="#2A2725"/>
+      <rect x="26" y="124" width="54" height="22" rx="3" fill="#FFE3D2"/>
+      <rect x="26" y="152" width="44" height="5" rx="1" fill="#F7EFE0"/>
+      <rect x="26" y="162" width="30" height="5" rx="1" fill="#FF6A1F"/>
+    </g>
+    <g>
+      <rect x="94" y="118" width="66" height="60" rx="6" fill="#2A2725"/>
+      <rect x="100" y="124" width="54" height="22" rx="3" fill="#FFE8CF"/>
+      <rect x="100" y="152" width="44" height="5" rx="1" fill="#F7EFE0"/>
+      <rect x="100" y="162" width="30" height="5" rx="1" fill="#FF6A1F"/>
+    </g>
+    <!-- tab bar -->
+    <rect x="10" y="228" width="160" height="22" rx="0" fill="#2A2725"/>
+    <g fill="rgba(247,239,224,0.5)">
+      <circle cx="35"  cy="239" r="3" fill="#FF6A1F"/>
+      <circle cx="75"  cy="239" r="3"/>
+      <circle cx="115" cy="239" r="3"/>
+      <circle cx="155" cy="239" r="3"/>
+    </g>
+    <text x="90" y="294" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="14" fill="#F7EFE0">Mini App</text>
+    <text x="90" y="312" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="600" font-size="10" fill="rgba(247,239,224,0.55)" letter-spacing="2">COMMERCE LAYER</text>
+  </g>
+</svg>

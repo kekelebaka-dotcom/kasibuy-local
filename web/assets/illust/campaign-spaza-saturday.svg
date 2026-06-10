@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" role="img" aria-label="Spaza Saturday — 10% off across spaza shops in Tembisa">
+  <rect width="600" height="336" rx="20" fill="#F7EFE0"/>
+  <!-- Sky strip -->
+  <rect x="20" y="20" width="560" height="100" rx="12" fill="#FFCB85"/>
+  <circle cx="120" cy="62" r="32" fill="#FFE5B0"/>
+  <!-- Spaza shop facade -->
+  <rect x="60" y="120" width="480" height="180" fill="#141414"/>
+  <!-- Awning red -->
+  <path d="M 40 120 L 560 120 L 530 144 L 70 144 Z" fill="#7A2B12"/>
+  <g fill="#3A1305" opacity="0.6">
+    <path d="M 100 120 L 88 144 L 102 144 L 114 120 Z"/>
+    <path d="M 200 120 L 188 144 L 202 144 L 214 120 Z"/>
+    <path d="M 300 120 L 288 144 L 302 144 L 314 120 Z"/>
+    <path d="M 400 120 L 388 144 L 402 144 L 414 120 Z"/>
+    <path d="M 500 120 L 488 144 L 502 144 L 514 120 Z"/>
+  </g>
+  <text x="300" y="115" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="900" font-size="20" fill="#FFD68A" letter-spacing="3">TEMBISA SPAZA</text>
+  <!-- Counter window -->
+  <rect x="100" y="170" width="180" height="110" fill="#FFCC66"/>
+  <g fill="#9E5E20" opacity="0.7">
+    <rect x="100" y="208" width="180" height="4"/>
+    <rect x="100" y="244" width="180" height="4"/>
+  </g>
+  <!-- Stocked goods (cans/bottles) -->
+  <g>
+    <rect x="110" y="180" width="14" height="22" fill="#FF6A1F"/>
+    <rect x="130" y="178" width="14" height="24" fill="#1F9D55"/>
+    <rect x="150" y="182" width="14" height="20" fill="#229ED9"/>
+    <rect x="170" y="180" width="14" height="22" fill="#FFCC66"/>
+    <rect x="190" y="178" width="14" height="24" fill="#7A2B12"/>
+    <rect x="210" y="180" width="14" height="22" fill="#FF6A1F"/>
+    <rect x="230" y="178" width="14" height="24" fill="#1F9D55"/>
+    <rect x="250" y="182" width="14" height="20" fill="#229ED9"/>
+  </g>
+  <!-- Big SAT sale tag -->
+  <g transform="translate(420 200) rotate(-12)">
+    <path d="M 0 0 L 110 0 L 130 30 L 110 60 L 0 60 Z" fill="#FF6A1F"/>
+    <circle cx="14" cy="30" r="6" fill="#F7EFE0"/>
+    <text x="36" y="26" font-family="'Plus Jakarta Sans',sans-serif" font-weight="900" font-size="22" fill="#F7EFE0">SAT</text>
+    <text x="36" y="48" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="14" fill="#141414">10% OFF</text>
+  </g>
+</svg>

@@ -18,6 +18,11 @@
 <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
 <link rel="apple-touch-icon" href="/assets/brand/app-icon.svg">
 <link rel="mask-icon" href="/assets/brand/favicon.svg" color="#FF6A1F">
+<!-- Preload above-the-fold hero background, responsive -->
+<link rel="preload" as="image" href="/assets/brand/hero-bg-desktop.svg"
+      media="(min-width: 760px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/brand/hero-bg-mobile.svg"
+      media="(max-width: 759px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
@@ -93,6 +98,14 @@
 
 <!-- ========== 1. HERO ========== -->
 <section class="hero hero-township">
+  <picture class="hero-bg" aria-hidden="true">
+    <source media="(min-width: 760px)" srcset="/assets/brand/hero-bg-desktop.svg">
+    <img src="/assets/brand/hero-bg-mobile.svg"
+         alt=""
+         decoding="async"
+         fetchpriority="high"
+         width="750" height="900">
+  </picture>
   <div class="container hero-inner">
     <div class="hero-copy">
       <span class="eyebrow">
@@ -124,38 +137,108 @@
       </div>
     </div>
     <div class="proof-stack" aria-hidden="true">
-      <!-- Mini App preview (anchor) -->
+      <!-- Mini App preview (anchor) — real Telegram Mini App layout -->
       <div class="proof-phone">
-        <div class="proof-phone-head">
-          <span class="now">14:32</span>
-          <span class="pill">Live</span>
+
+        <!-- 1. Status bar (iOS-like) -->
+        <div class="pp-status">
+          <span>14:32</span>
+          <span class="sys">
+            <span class="bars">●●●●</span>
+            <span class="battery">96</span>
+          </span>
         </div>
-        <div class="proof-app-bar">
-          <span class="mark">K</span>
-          <span class="name">KasiBuy</span>
-          <span class="loc">📍 Soweto</span>
+
+        <!-- 2 + 3. Telegram top bar with KasiBuy Mini App title -->
+        <div class="pp-tg-bar">
+          <span class="back">‹</span>
+          <span class="tg-mark"></span>
+          <span class="name">
+            <strong>KasiBuy</strong>
+            <small>mini app · @KasiBuyBot</small>
+          </span>
+          <span class="menu">⋯</span>
         </div>
-        <div class="proof-banner">
-          <span class="eyebrow-mini">Live campaign</span>
-          <strong>Mother's Day · 12 sellers, free delivery</strong>
-        </div>
-        <div class="proof-listings">
-          <div class="proof-listing">
-            <span class="avatar" style="background:var(--sunset-soft);">🛍️</span>
-            <span class="text"><strong>Mama Lebo's Spaza</strong><small>Soweto · 4.9 ★</small></span>
-            <span class="price">R148</span>
+
+        <!-- Mini App body -->
+        <div class="pp-body">
+
+          <!-- 4. Location greeting -->
+          <div class="pp-greet">
+            <strong>Howzit, Thandi 👋</strong>
+            <small>📍 Soweto · what's hot today</small>
           </div>
-          <div class="proof-listing">
-            <span class="avatar" style="background:#FFE8CF;">🎂</span>
-            <span class="text"><strong>Nandi's Cakes</strong><small>Tembisa · 4.8 ★</small></span>
-            <span class="price">R220</span>
+
+          <!-- 5. Search bar -->
+          <div class="pp-search">
+            <span class="ico">🔍</span>
+            <span>Search township sellers…</span>
+            <span class="kbd">⌘K</span>
           </div>
-          <div class="proof-listing">
-            <span class="avatar" style="background:var(--commerce-soft);">👔</span>
-            <span class="text"><strong>Bra Sipho Tailors</strong><small>Alex · 4.9 ★</small></span>
-            <span class="price">R380</span>
+
+          <!-- 6. Category chips -->
+          <div class="pp-cats">
+            <span class="pp-cat is-active">All</span>
+            <span class="pp-cat">Spaza</span>
+            <span class="pp-cat">Food</span>
+            <span class="pp-cat">Fashion</span>
+            <span class="pp-cat">Salon</span>
+          </div>
+
+          <!-- 7. Featured campaign banner -->
+          <div class="proof-banner">
+            <span class="eyebrow-mini">Live campaign · Soweto</span>
+            <strong>Mother's Day · 12 sellers</strong>
+            <span class="meta-line">Free delivery before 14:00</span>
+          </div>
+
+          <!-- 8. Hot local deals heading -->
+          <div class="pp-section">
+            <span>🔥 Hot local deals</span>
+            <span class="link">See all →</span>
+          </div>
+
+          <!-- 9 + 10. Product cards with prices + verified seller badges -->
+          <div class="pp-products">
+            <div class="pp-prod">
+              <div class="img" style="background:var(--sunset-soft);">
+                <span class="deal">-10%</span>
+                🛍️
+              </div>
+              <span class="name">
+                <strong>Mama Lebo</strong>
+                <span class="verified" title="Verified by KasiBuy">✓</span>
+              </span>
+              <span class="meta">Soweto · 4.9 ★</span>
+              <span class="price-row">
+                <span class="price">R148</span>
+                <span class="strike">R165</span>
+              </span>
+            </div>
+            <div class="pp-prod">
+              <div class="img" style="background:#FFE8CF;">🎂</div>
+              <span class="name">
+                <strong>Nandi's Cakes</strong>
+                <span class="verified" title="Verified by KasiBuy">✓</span>
+              </span>
+              <span class="meta">Tembisa · 4.8 ★</span>
+              <span class="price-row">
+                <span class="price">R220</span>
+              </span>
+            </div>
           </div>
         </div>
+
+        <!-- 11. Bottom navigation -->
+        <div class="pp-tabbar">
+          <span class="pp-tab is-active"><span class="ti">🏠</span><span>Home</span></span>
+          <span class="pp-tab"><span class="ti">🔎</span><span>Search</span></span>
+          <span class="pp-tab"><span class="ti">🛒</span><span>Cart</span><span class="badge"></span></span>
+          <span class="pp-tab"><span class="ti">👤</span><span>Me</span></span>
+        </div>
+
+        <!-- 12. Bot footer -->
+        <div class="pp-bot-footer">Powered by <b>@KasiBuyBot</b> · KasiBuy Mini App</div>
       </div>
 
       <!-- 1. Verified seller card -->
@@ -254,25 +337,33 @@
     </div>
     <div class="grid grid-4">
       <article class="card card-hover">
-        <span class="card-icon">🔍</span>
+        <img class="illust illust-step" src="/assets/illust/step-discover.svg"
+             alt="A magnifying glass over a sunset township with glowing storefronts"
+             width="400" height="300" loading="lazy" decoding="async">
         <span class="chip chip-charcoal" style="align-self:flex-start;">01 · Discover</span>
         <h3 class="card-title">Find your township</h3>
         <p class="card-body">Browse verified sellers near you. Fresh stock, today's offers, seller ratings — all in one feed.</p>
       </article>
       <article class="card card-hover">
-        <span class="card-icon" style="background:#D6EEFA;color:#1A88BD;">💬</span>
+        <img class="illust illust-step" src="/assets/illust/step-chat.svg"
+             alt="Two chat bubbles — one from the KasiBuy bot, one from a buyer — exchanging messages"
+             width="400" height="300" loading="lazy" decoding="async">
         <span class="chip chip-charcoal" style="align-self:flex-start;">02 · Chat</span>
         <h3 class="card-title">Talk to the seller</h3>
         <p class="card-body">One-tap chat. Ask about sizes, timing, delivery — directly inside Telegram. No new app, no new login.</p>
       </article>
       <article class="card card-hover">
-        <span class="card-icon green">🛒</span>
+        <img class="illust illust-step" src="/assets/illust/step-buy.svg"
+             alt="A phone showing a cart with R148 total, an escrow lock badge and a KasiBuy parcel"
+             width="400" height="300" loading="lazy" decoding="async">
         <span class="chip chip-charcoal" style="align-self:flex-start;">03 · Buy</span>
         <h3 class="card-title">Order &amp; pay safely</h3>
         <p class="card-body">Pay on delivery or via secure escrow. Money is held until you confirm the order arrived in good shape.</p>
       </article>
       <article class="card card-hover">
-        <span class="card-icon" style="background:var(--sunset-soft);color:var(--sunset-deep);">📈</span>
+        <img class="illust illust-step" src="/assets/illust/step-grow.svg"
+             alt="Growth bars rising over a storefront silhouette, with an upward trend arrow"
+             width="400" height="300" loading="lazy" decoding="async">
         <span class="chip chip-charcoal" style="align-self:flex-start;">04 · Grow</span>
         <h3 class="card-title">Build trust, level up</h3>
         <p class="card-body">Sellers grow ratings, unlock features, get payouts. Buyers earn wallet credits with every order.</p>
@@ -306,6 +397,9 @@
           </a>
           <a href="/how-it-works" class="btn btn-ghost-dark btn-lg" style="color:#fff; border-color: rgba(255,255,255,0.4);">How it works</a>
         </div>
+        <img class="illust illust-pane" src="/assets/illust/buyers.svg"
+             alt="A customer in their township receiving a KasiBuy parcel while holding a phone open to the Mini App"
+             width="600" height="400" loading="lazy" decoding="async">
       </article>
 
       <!-- For Sellers -->
@@ -325,6 +419,9 @@
           </a>
           <a href="/sellers" class="btn btn-ghost-dark btn-lg">See seller tools</a>
         </div>
+        <img class="illust illust-pane" src="/assets/illust/sellers.svg"
+             alt="A seller at their township storefront beside KasiBuy parcels with an OPEN sign at sunset"
+             width="600" height="400" loading="lazy" decoding="async">
       </article>
     </div>
   </div>
@@ -342,20 +439,26 @@
          data-kb-track="campaign_cta_clicked" data-kb-label="home-campaigns-all">All campaigns →</a>
     </div>
     <div class="grid grid-3">
-      <article class="card card-sunset card-hover" style="position:relative; overflow:visible;">
+      <article class="card card-hover" style="position:relative; overflow:visible;">
+        <img class="illust illust-campaign" src="/assets/illust/campaign-mothers-day.svg"
+             alt="Mother's Day campaign — flowers and a heart over a Soweto sunset"
+             width="600" height="336" loading="lazy" decoding="async">
         <span class="kb-stamp top-right" role="img" aria-label="KasiBuy campaign"></span>
-        <span class="chip chip-charcoal" style="align-self:flex-start;">Live now · Soweto</span>
+        <span class="chip chip-sunset" style="align-self:flex-start;">Live now · Soweto</span>
         <h3 class="card-title">Mother's Day · 12 sellers, free delivery</h3>
-        <p class="card-body" style="color:rgba(20,20,20,0.78);">Flowers, cakes, sleepwear and gift hampers from twelve hand-picked Soweto sellers. Order by 14:00 for same-day.</p>
+        <p class="card-body">Flowers, cakes, sleepwear and gift hampers from twelve hand-picked Soweto sellers. Order by 14:00 for same-day.</p>
         <div class="card-foot">
-          <a href="/campaigns/mothers-day-soweto" class="btn btn-secondary btn-sm"
+          <a href="/campaigns/mothers-day-soweto" class="btn btn-ghost btn-sm"
              data-kb-track="campaign_cta_clicked" data-kb-label="home-mothers-day">View →</a>
-          <a class="btn btn-cream btn-sm"
+          <a class="btn btn-primary btn-sm"
              data-kb-telegram data-tg-intent="campaign" data-tg-payload="mothers-day-soweto"
              data-tg-label="home-campaign-mothers-day">Open in Telegram</a>
         </div>
       </article>
       <article class="card card-hover">
+        <img class="illust illust-campaign" src="/assets/illust/campaign-spaza-saturday.svg"
+             alt="A Tembisa spaza shop facade with a bold SAT 10% off sale tag"
+             width="600" height="336" loading="lazy" decoding="async">
         <span class="chip chip-sunset" style="align-self:flex-start;">Saturday · Tembisa</span>
         <h3 class="card-title">Spaza Saturday</h3>
         <p class="card-body">10% off across 40+ spaza shops in Tembisa. Stock up on essentials from sellers you already trust.</p>
@@ -367,12 +470,15 @@
              data-tg-label="home-campaign-spaza">Open campaign</a>
         </div>
       </article>
-      <article class="card card-charcoal card-hover">
+      <article class="card card-hover">
+        <img class="illust illust-campaign" src="/assets/illust/campaign-heritage.svg"
+             alt="Heritage Market — Ndebele-inspired chevron pattern with a KasiBuy stamp"
+             width="600" height="336" loading="lazy" decoding="async">
         <span class="chip chip-sunset" style="align-self:flex-start;">Coming · Heritage Month</span>
         <h3 class="card-title">Heritage Market</h3>
         <p class="card-body">A celebration of kasi-made fashion, food and craft. Apply to feature your business this September.</p>
         <div class="card-foot">
-          <a href="/sellers/apply" class="btn btn-cream btn-sm"
+          <a href="/sellers/apply" class="btn btn-primary btn-sm"
              data-kb-track="seller_cta_clicked" data-kb-label="home-heritage-feature">Apply to feature →</a>
         </div>
       </article>
@@ -388,6 +494,9 @@
       <h2 class="h-1 balance">Built for the way the kasi economy actually works.</h2>
       <p class="lede">We verify every seller. We hold every payment until delivery is confirmed. And there's always a human you can talk to.</p>
     </div>
+    <img class="illust illust-trust" src="/assets/illust/trust-hero.svg"
+         alt="Trust panel: verified ID card, escrow lock with a KasiBuy parcel, a 24-hour SLA clock and three township coordinators"
+         width="1000" height="360" loading="lazy" decoding="async">
     <div class="grid grid-4">
       <article class="card card-cream">
         <span class="card-icon green">🛡️</span>
@@ -428,6 +537,9 @@
       <h2 class="h-1 balance" style="color:var(--cream);">Three surfaces. One platform.</h2>
       <p class="lede">Each layer has a job — and together they make a social commerce platform that actually fits township life.</p>
     </div>
+    <img class="illust illust-ecosystem" src="/assets/illust/ecosystem-diagram.svg"
+         alt="KasiBuy ecosystem: the public website connects to the @KasiBuyBot Telegram bot, which opens into the KasiBuy Mini App"
+         width="1200" height="420" loading="lazy" decoding="async">
     <div class="flow">
       <article class="flow-step is-web">
         <span class="flow-icon">🌍</span>

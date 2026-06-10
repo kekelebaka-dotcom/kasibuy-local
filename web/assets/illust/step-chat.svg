@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Chat with sellers inside Telegram">
+  <rect width="400" height="300" rx="20" fill="#F7EFE0"/>
+  <!-- Bot bubble (left, sunset) -->
+  <g>
+    <path d="M 40 80 Q 40 60 60 60 L 220 60 Q 240 60 240 80 L 240 130 Q 240 150 220 150 L 90 150 L 60 170 L 70 150 L 60 150 Q 40 150 40 130 Z" fill="#FF6A1F"/>
+    <!-- K mark avatar -->
+    <circle cx="68" cy="92" r="14" fill="#141414"/>
+    <text x="68" y="98" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="900" font-size="14" fill="#F7EFE0">K</text>
+    <!-- Bot message lines -->
+    <rect x="92" y="86" width="130" height="6" rx="3" fill="#F7EFE0" opacity="0.92"/>
+    <rect x="92" y="100" width="110" height="6" rx="3" fill="#F7EFE0" opacity="0.7"/>
+    <rect x="92" y="114" width="70" height="6" rx="3" fill="#F7EFE0" opacity="0.5"/>
+  </g>
+  <!-- Buyer bubble (right, Telegram blue) -->
+  <g>
+    <path d="M 160 180 Q 160 160 180 160 L 340 160 Q 360 160 360 180 L 360 230 Q 360 250 340 250 L 310 250 L 340 270 L 320 250 L 180 250 Q 160 250 160 230 Z" fill="#229ED9"/>
+    <rect x="180" y="186" width="120" height="6" rx="3" fill="#F7EFE0" opacity="0.9"/>
+    <rect x="180" y="200" width="160" height="6" rx="3" fill="#F7EFE0" opacity="0.7"/>
+    <rect x="180" y="214" width="80" height="6" rx="3" fill="#F7EFE0" opacity="0.5"/>
+    <!-- read tick -->
+    <path d="M 332 230 L 338 236 L 348 226" stroke="#F7EFE0" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Green commerce dot -->
+  <circle cx="40" cy="260" r="10" fill="#1F9D55"/>
+</svg>
